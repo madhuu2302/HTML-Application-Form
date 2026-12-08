@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"content="width=device-width,initial-scale=1.0">
+        <title>Application form </title>
+    </head>
+    <body>
+        <center>
+            <img src="https://tse3.mm.bing.net/th/id/OIP.2_x3Z_Fth2Yi0LTeWf43VAHaEK?r=0&pid=Api&h=220&P=0"altr="no image"width=300 height="150">
+            <h1>University of Texas</h1>
+            <h2>Application form</h2>
+            <p>The university follows discipline,praesidium and civitatis to grow students behaviour in society</p>
+        </center>
+        <hr>
+        <form method="post"action="#">
+            <h1>Personal Information</h1>
+            <label>Full Name</label>
+            <input type="text"name="fullname">
+            <br><br>
+            <label>DOB</label>
+            <input type="date"name="dob"<br><br>
+            <label>Gender</label>
+            <input type="radio"name="gender"value="male">male
+            <input type="radio"name="gender"value="female">female
+            <input type="radio"name="gender"value="other">other
+            <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email"
+               placeholder="Enter your email">
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="phone"
+               placeholder="Enter phone number">
+        <br><br>
+
+        <label>Address:</label>
+        <br>
+        <textarea name="address" rows="4" cols="30"
+                  placeholder="Enter your address"></textarea>
+        <br><br>
+
+        <hr>
+
+        <h2>Educational Information</h2>
+
+        <label>10th Mark:</label>
+        <input type="number" name="tenth">
+        <br><br>
+
+        <label>12th Mark:</label>
+        <input type="number" name="twelfth">
+        <br><br>
+
+        <label>Course:</label>
+
+        <select name="course">
+            <option value="">Select Course</option>
+            <option>B.Sc Computer Science</option>
+            <option>B.Sc Computer Science with AI</option>
+            <option>BCA</option>
+            <option>B.Com</option>
+            <option>B.Sc Mathematics</option>
+        </select>
+
+        <br><br>
+
+        <label>Upload Photo:</label>
+        <input type="file" name="photo">
+        <br><br>
+<hr>
+        <h2>Declaration</h2>
+        <input type="checkbox" name="declaration">
+        I declare that the above information is true.
+        <br><br>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+        </form>
+    </body>
+</html>
